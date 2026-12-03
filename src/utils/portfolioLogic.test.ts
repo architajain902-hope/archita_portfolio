@@ -156,7 +156,7 @@ test('portfolio data omits phone number and limits Programming Languages to Pyth
   assert.ok(PROFILE.email);
   assert.ok(PROFILE.location);
   assert.ok(PROFILE.githubUrl);
-  assert.equal(PROFILE.linkedinUrl, 'https://www.linkedin.com/in/');
+  assert.equal(PROFILE.linkedinUrl, 'https://www.linkedin.com/in/archita-jain902');
 
   const programmingCluster = SKILL_CLUSTERS.find(
     (c) => c.id === 'programming-cluster'
