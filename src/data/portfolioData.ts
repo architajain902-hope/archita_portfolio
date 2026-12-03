@@ -22,7 +22,7 @@ export const PROFILE = {
   institution: 'Samrat Ashok Technological Institute (SATI), Vidisha',
   degree: 'B.Tech CSE (IoT) · Class of 2030',
   githubUrl: 'https://github.com/architajain902-hope',
-  linkedinUrl: 'https://www.linkedin.com/in/archita-jain-sati',
+  linkedinUrl: 'https://www.linkedin.com/in/',
   heroImage: '/src/assets/images/hero_dev_workspace_1796229006076.jpg',
 };
 
@@ -546,7 +546,7 @@ export const COMMAND_PALETTE_ITEMS: CommandActionItem[] = [
   {
     id: 'visit-linkedin',
     title: 'Visit LinkedIn Profile',
-    subtitle: 'linkedin.com/in/archita-jain-sati · Connect & experience',
+    subtitle: 'https://www.linkedin.com/in/ · Connect & experience',
     group: 'Actions',
     keywords: 'linkedin profile network connect sati',
     href: PROFILE.linkedinUrl,
